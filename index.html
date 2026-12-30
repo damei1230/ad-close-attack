@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>広告ぜんぶ閉じろ</title>
+<meta name="claude:search" content="画面を埋め尽くす架空の広告を全部閉じる速さを競うタイムアタックゲーム。偽の閉じるボタンや逃げる×ボタンがある。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><span id="left">出ている広告 0</span><span id="time">0.00秒</span></header>
+<div id="stage">
+<div id="scroll"><article id="page"></article></div>
+<div id="layer"></div>
+<div id="reader" hidden></div>
+<div id="menu">
+<h1>広告ぜんぶ閉じろ</h1>
+<p>浮いて出る広告を全部閉じて、記事の最後までたどり着け。<br>文章の間の広告はスルーOK。<br>押し間違えると+1秒。</p>
+<p id="result" aria-live="polite"></p>
+<button data-n="20">怪しいサイトにいく</button>
+<div id="library"></div>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
